@@ -110,3 +110,4 @@ et l'extraire dans `C:\CNRPark`.
 - [Section 2](https://github.com/seydi-alioune-gueye/lbp-section2-classification)
 - [Section 3](https://github.com/seydi-alioune-gueye/lbp-section3-metriques)
 - [Section 4](https://github.com/seydi-alioune-gueye/lbp-section4-multiechelle)
+- [Section 6](https://github.com/seydi-alioune-gueye/lbp-section6-multivues)
